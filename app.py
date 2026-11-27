@@ -2,7 +2,7 @@ import streamlit as st
 
 # ===================== 页面基础配置 =====================
 st.set_page_config(
-    page_title="佛教形式化学修体系",
+    page_title="佛学形式化学修体系",
     page_icon="📜",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -227,7 +227,7 @@ SCHOOLS = {
 }
 
 # ===================== 侧边栏导航 =====================
-st.sidebar.title("📜 佛教形式化学修体系")
+st.sidebar.title("📜 佛学形式化学修体系")
 st.sidebar.caption("对标 Weil 猜想形式化讲义架构")
 menu = st.sidebar.radio(
     "目录导航",
